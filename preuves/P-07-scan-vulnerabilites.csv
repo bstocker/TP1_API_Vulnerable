@@ -1,0 +1,6 @@
+﻿ref;serveur;vulnerabilite;cvss;exploitee_connue;detail;correctif
+V1;SRV-EDITION;CVE-2021-44228 (Log4Shell);10.0;oui;Exécution de code à distance dans la bibliothèque Log4j 2;Log4j 2.17.1 ou plus
+V2;SRV-WEB;CVE-2024-6387 (regreSSHion);8.1;à vérifier;Exécution de code à distance par le service SSH, difficile à réussir;OpenSSH 9.8 ou correctif de la distribution
+V3;SRV-BDD;CVE-2025-1094 (PostgreSQL);8.1;à vérifier;Injection SQL dans certains usages de l'outil psql;PostgreSQL 16.7 ou plus
+V4;SRV-WEB;En-tête de sécurité HSTS absent;sans;non;Une première visite non chiffrée pourrait être détournée;Une ligne de configuration
+V5;Postes du siège;Certificat interne expiré sur l'imprimante;sans;non;Message d'alerte à l'impression;Renouveler le certificat

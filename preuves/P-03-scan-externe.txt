@@ -1,0 +1,18 @@
+# Scan réalisé depuis Internet avec l'accord écrit de VALMÉRYS et de Nuvéa
+# Outil : nmap. Date : lundi 25 janvier 2027, 21:40. Auditeur : équipe d'audit
+# "open" = un service répond. "filtered" = le pare-feu bloque.
+
+Nmap scan report for planeo.valmerys.example (198.51.100.20)      [SRV-WEB]
+PORT      STATE     SERVICE     VERSION
+22/tcp    open      ssh         OpenSSH 9.6p1
+80/tcp    open      http        nginx (redirection vers https)
+443/tcp   open      ssl/http    nginx
+5432/tcp  filtered  postgresql
+
+Nmap scan report for supervision.valmerys.example (198.51.100.21) [SUPERVISION]
+PORT      STATE     SERVICE     VERSION
+22/tcp    filtered  ssh
+443/tcp   filtered  https
+9090/tcp  open      http        Console de supervision (aucune page de connexion)
+
+Nmap done: 2 IP addresses scanned

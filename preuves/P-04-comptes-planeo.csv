@@ -1,0 +1,60 @@
+﻿identifiant;nom;matricule;role;agence;statut;mfa;derniere_connexion
+admin;Compte administrateur;;admin;Siège;actif;non;2027-01-24
+b.lagarde;Bruno Lagarde;V0103;admin;Siège;actif;oui;2027-01-15
+d.ollivier;Damien Ollivier;V0106;admin;Siège;actif;non;2026-08-28
+h.vasseur;Hélène Vasseur;V0107;admin;Siège;actif;non;2027-01-22
+l.quere;Laurent Quéré;V0101;admin;Siège;actif;oui;2027-01-09
+n.ferrand;Nadia Ferrand;V0102;admin;Siège;actif;oui;2027-01-16
+s.mendes;Sofia Mendes;V0104;admin;Siège;actif;non;2027-01-18
+svc-sauvegarde;Tâche de sauvegarde automatique;(service);admin;Siège;actif;non;2027-01-25
+test-recette;Compte de test;;admin;Siège;actif;non;2026-02-11
+y.caron;Yves Caron;V0105;admin;Siège;actif;oui;2027-01-22
+a.ruiz.kori;Ana Ruiz;(prestataire);admin;Studio Kori;actif;oui;2027-01-14
+kori-support;Support Kori (équipe);;admin;Studio Kori;actif;non;2027-01-20
+p.novak.kori;Pavel Novak;(prestataire);admin;Studio Kori;actif;non;2027-01-16
+t.weiss.kori;Tom Weiss;(prestataire);admin;Studio Kori;actif;oui;2027-01-07
+d.pichon;Denis Pichon;V0134;coordinateur;Angers;actif;non;2027-01-17
+a.fabre;Adam Fabre;V0139;intervenant;Angers;actif;non;2027-01-17
+a.joly;Anna Joly;V0146;intervenant;Angers;actif;non;2027-01-10
+c.vidal;Clara Vidal;V0140;intervenant;Angers;actif;non;2027-01-23
+e.rossi;Enzo Rossi;V0135;intervenant;Angers;actif;non;2027-01-17
+e.weber;Elsa Weber;V0150;intervenant;Angers;actif;non;2027-01-23
+g.legall;Gaël Le Gall;V0147;intervenant;Angers;actif;non;2027-01-20
+i.kovac;Ivan Kovac;V0143;intervenant;Angers;actif;non;2027-01-19
+j.pires;Jade Pires;V0142;intervenant;Angers;actif;non;2027-01-22
+k.nasser;Karim Nasser;V0137;intervenant;Angers;actif;non;2027-01-21
+l.brun;Lucie Brun;V0148;intervenant;Angers;actif;non;2027-01-19
+m.camara;Malik Camara;V0145;intervenant;Angers;désactivé;non;2026-12-18
+m.carre;Manon Carré;V0136;intervenant;Angers;actif;non;2027-01-20
+m.royer;Marius Royer;V0151;intervenant;Angers;actif;non;2027-01-19
+n.adam;Nina Adam;V0152;intervenant;Angers;actif;non;2027-01-24
+n.hamon;Noé Hamon;V0141;intervenant;Angers;actif;non;2027-01-19
+r.tessier;Rose Tessier;V0144;intervenant;Angers;désactivé;non;2026-09-29
+t.mansour;Tarek Mansour;V0149;intervenant;Angers;actif;non;2027-01-19
+z.aubry;Zoé Aubry;V0138;intervenant;Angers;actif;non;2027-01-16
+s.hameau;Sylvie Hameau;V0133;responsable_agence;Angers;actif;oui;2027-01-16
+e.henry;Emma Henry;V0124;coordinateur;Nantes Nord;actif;non;2027-01-23
+l.perrin;Lucas Perrin;V0111;coordinateur;Nantes Nord;actif;non;2027-01-17
+m.dore;Mathieu Doré;V0110;coordinateur;Nantes Nord;actif;non;2027-01-16
+a.diop;Awa Diop;V0112;intervenant;Nantes Nord;actif;non;2027-01-19
+a.martel;Alice Martel;V0128;intervenant;Nantes Nord;actif;non;2027-01-19
+c.leroux;Chloé Leroux;V0126;intervenant;Nantes Nord;actif;non;2027-01-19
+f.sow;Fatou Sow;V0123;intervenant;Nantes Nord;actif;non;2027-01-17
+h.lopez;Hugo Lopez;V0116;intervenant;Nantes Nord;actif;non;2026-12-03
+i.bakri;Inès Bakri;V0113;intervenant;Nantes Nord;actif;non;2027-01-17
+j.petit;Julie Petit;V0119;intervenant;Nantes Nord;actif;non;2027-01-22
+l.colin;Louis Colin;V0122;intervenant;Nantes Nord;actif;non;2027-01-19
+l.costa;Lina Costa;V0130;intervenant;Nantes Nord;actif;non;2027-01-20
+l.garnier;Léa Garnier;V0115;intervenant;Nantes Nord;actif;non;2027-01-19
+m.faure;Maya Faure;V0121;intervenant;Nantes Nord;actif;non;2027-01-18
+n.haddad;Nora Haddad;V0117;intervenant;Nantes Nord;actif;non;2027-01-22
+o.farah;Omar Farah;V0127;intervenant;Nantes Nord;actif;non;2027-01-24
+p.morin;Paul Morin;V0114;intervenant;Nantes Nord;actif;non;2027-01-18
+r.guerin;Rémi Guérin;V0131;intervenant;Nantes Nord;actif;non;2027-01-18
+s.benali;Samir Benali;V0118;intervenant;Nantes Nord;actif;non;2027-01-15
+s.marchal;Sarah Marchal;V0132;intervenant;Nantes Nord;actif;non;2027-01-19
+t.roche;Théo Roche;V0120;intervenant;Nantes Nord;désactivé;non;2026-11-19
+v.blanc;Victor Blanc;V0129;intervenant;Nantes Nord;actif;non;2027-01-18
+y.amrani;Yanis Amrani;V0125;intervenant;Nantes Nord;actif;non;2027-01-19
+c.rousseau;Claire Rousseau;V0109;responsable_agence;Nantes Nord;actif;oui;2027-01-19
+k.belhadj;Karim Belhadj;V0108;responsable_agence;Siège;actif;oui;2027-01-18

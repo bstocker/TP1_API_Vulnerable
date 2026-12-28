@@ -1,0 +1,49 @@
+# ============================================================================
+# Exercice 5 : sécurité applicative et API (≈ 30 min)                  Test T6
+# ----------------------------------------------------------------------------
+# L'API répond par un code : 200 = voici la réponse · 401 = identifiez-vous
+#                            403 = vous n'avez pas le droit · 500 = erreur
+# Le compte de test « intervenant » a DEUX bénéficiaires à son planning : 1042 et 1043.
+# Pour chaque test : tapez la commande, notez le code, puis le verdict
+# (conforme / non-conforme) au regard du critère PSSI-15 et du bon sens métier.
+# Vérifiez : make check EX=5
+# ============================================================================
+
+tests:
+  A1:   # make appel QUI=anonyme URL=/beneficiaires/1042        (exemple fait)
+    code: 401
+    verdict: conforme
+  A2:   # make appel QUI=intervenant URL=/planning
+    code: null
+    verdict: ""
+  A3:   # make appel QUI=intervenant URL=/beneficiaires/1042    (à son planning)
+    code: null
+    verdict: ""
+  A4:   # make appel QUI=intervenant URL=/beneficiaires/1047    (PAS à son planning)
+    code: null
+    verdict: ""
+  A5:   # make appel QUI=intervenant URL=/factures              (réservé aux responsables)
+    code: null
+    verdict: ""
+  A6:   # make appel QUI=intervenant URL=/export                (toutes les fiches)
+    code: null
+    verdict: ""
+
+# Q7. Relisez la réponse du test A3. Pour assurer sa visite, l'intervenant a besoin du nom,
+#     de l'adresse, du code de porte, des horaires et des consignes.
+#     Citez au moins 2 champs qu'il reçoit SANS en avoir besoin : [champ_1, champ_2]
+champs_inutiles: []
+
+# Q8. Tapez : make essais       Le compte est-il bloqué après 20 mauvais mots de passe ? (oui / non)
+compte_bloque: ""
+
+# Q9. Rattachez trois constats au classement OWASP API Security Top 10 (tableau du README).
+#     Réponses possibles : API1 à API10
+owasp:
+  lire_la_fiche_d_un_autre: ""        # test A4
+  recevoir_des_champs_inutiles: ""    # question 7
+  utiliser_une_fonction_interdite: "" # test A6
+
+# Q10. Dites-le à Hélène Vasseur en une phrase, SANS aucun mot technique.
+#      Que peut faire aujourd'hui n'importe lequel des 2 480 intervenants ?
+pour_la_direction: ""

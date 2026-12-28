@@ -1,0 +1,11 @@
+﻿ref;fichier;collectee_le;source;methode;empreinte_sha256
+P-01;P-01-matrice-flux.csv;2027-01-19 11:20;Laurent Quéré (DSI);document transmis;f28fa41262834a0335f958dc5baf6452e751704d45908020ec1b44639abfeec6
+P-02;P-02-regles-pare-feu.csv;2027-01-25 14:10;Nadia Ferrand;export du pare-feu fait devant nous;1a63592995d68e4a4dc9b535c56ce1b6329336f670a38f1a4867e22c3412d9d9
+P-03;P-03-scan-externe.txt;2027-01-25 21:40;Équipe d'audit;test réalisé par nous;9508c96d8695beef074498cecd4cf66dffadfcfa663e19ae433c9a74c6c5f911
+P-04;P-04-comptes-planeo.csv;2027-01-25 15:30;Laurent Quéré (DSI);export de PLANÉO fait devant nous;ce6acfcec708ee2b44b32e6d47c270d1921c639508fcdf331e4772de7b18959d
+P-05;P-05-effectif-rh.csv;2027-01-25 16:05;Direction des ressources humaines;export du SIRH;de6e6789ba60faeb5195bc7f46a7b43afa519b7260b3c90c0b8721b94500f4a6
+P-06;P-06-sshd_config-srv-web.txt;2027-01-26 09:15;Nadia Ferrand;copie du fichier faite devant nous;c03410092f6aa4d1c91d6b860fb8317ea9158adc600d4c9e2ed501b96238ba38
+P-07;P-07-scan-vulnerabilites.csv;2027-01-26 09:40;Équipe d'audit;test réalisé par nous;6b154513332b18f71d16a59428d933add7afddd56cacd29c2a5aa11358eb8fa4
+P-08;P-08-journal-connexions.log;2027-01-26 11:00;Nadia Ferrand;extrait du 14 au 19 janvier, copié devant nous;b45ac8781ac358716551824696f6e23717ade72df0a712062745e52c70ed719e
+P-09;P-09-comptes-rendus-sauvegarde.csv;2027-01-26 11:20;Nadia Ferrand;export des 30 derniers jours;c293fc4ef2d266026ce3aee211b06feff81b8b79674659ab0b7be3dba30e1cab
+P-10;P-10-entretien-infrastructure.md;2027-01-26 10:00;Équipe d'audit;entretien relu et validé;5862ad0900ca71eaf198f78bdd8f78c058a7cec6ed1689c95ab01579c74bf26b

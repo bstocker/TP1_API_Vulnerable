@@ -1,0 +1,27 @@
+# ============================================================================
+# Pour aller plus loin : la chaîne d'attaque (facultatif)
+# ----------------------------------------------------------------------------
+# Vérifiez : make check EX=+
+# ============================================================================
+
+# Q1. Remettez dans l'ordre ce qui s'est passé la nuit du 17 janvier.
+#     a = lecture des fiches une par une        b = essai de mots de passe sur de nombreux comptes
+#     c = personne ne s'en aperçoit             d = connexion avec le compte d'une personne partie
+ordre: []
+
+# Q2. Pour chaque étape, quelle mesure l'aurait arrêtée ou révélée ? (une phrase par étape)
+mesures:
+  a: ""
+  b: ""
+  c: ""
+  d: ""
+
+# Q3. L'équipe de développement a oublié une ANCIENNE version de l'API (v0). Trouvez-la.
+#     make appel QUI=anonyme URL=/api/v0/beneficiaires       Que constatez-vous ? Quel numéro OWASP ?
+ancienne_version: ""
+owasp: ""
+
+# Q4. Ces preuves démontrent-elles que les vols de NOVEMBRE viennent de PLANÉO ?
+#     (oui / non) et pourquoi. C'est la question qu'on vous posera en comité de direction.
+prouve_les_vols: ""
+pourquoi: ""

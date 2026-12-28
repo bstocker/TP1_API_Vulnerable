@@ -1,0 +1,19 @@
+name: Vérification du TP
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifier:
+    # Le dépôt modèle contient les exercices vides : on ne vérifie que les copies des étudiants
+    if: github.repository != 'bstocker/TP1_API_Vulnerable'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet -r requirements.txt
+      - name: make check
+        run: python3 outils/verifier.py --ci

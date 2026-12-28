@@ -1,0 +1,23 @@
+{
+  "name": "TP1 - Audit technique de VALMÉRYS",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "pip install --quiet -r requirements.txt",
+  "postStartCommand": "make api",
+  "postAttachCommand": "clear && echo 'Bienvenue ! Lisez README.md, puis tapez : make check'",
+  "portsAttributes": {
+    "8080": { "label": "API-PLANEO (recette)", "onAutoForward": "silent" },
+    "9090": { "label": "Console de supervision", "onAutoForward": "silent" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["redhat.vscode-yaml", "mechatroner.rainbow-csv"],
+      "settings": {
+        "files.autoSave": "afterDelay",
+        "[yaml]": { "editor.tabSize": 2 },
+        "workbench.startupEditor": "readme"
+      }
+    },
+    "codespaces": { "openFiles": ["README.md", "travail/ex1_exposition.yaml"] }
+  }
+}

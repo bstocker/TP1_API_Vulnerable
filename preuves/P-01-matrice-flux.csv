@@ -1,0 +1,8 @@
+﻿flux;source;destination;port;usage;valide_par;date
+F1;Internet;SRV-WEB;443;PLANEO, API et portail (chiffre);L. Quéré;2024-02-12
+F2;Internet;SRV-WEB;80;Redirection automatique vers 443;L. Quéré;2024-02-12
+F3;SRV-WEB;SRV-BDD;5432;PLANEO lit et écrit dans sa base;L. Quéré;2024-02-12
+F4;Poste admin DSI;SRV-WEB;22;Administration du serveur (SSH);L. Quéré;2024-02-12
+F5;Poste admin DSI;SRV-BDD;22;Administration du serveur (SSH);L. Quéré;2024-02-12
+F6;Poste admin DSI;SUPERVISION;9090;Consultation de la console;L. Quéré;2024-02-12
+F7;SRV-BDD;SRV-NAS;445;Sauvegarde de nuit;L. Quéré;2024-02-12

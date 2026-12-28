@@ -1,0 +1,30 @@
+# ============================================================================
+# Exercice 3 : durcissement et vulnérabilités (≈ 20 min)               Test T3
+# ----------------------------------------------------------------------------
+#     make voir F=P-06       les réglages réels du serveur SRV-WEB
+#     docs/durcissement.md   les réglages attendus (critère PSSI-10)
+#     make voir F=P-07       les vulnérabilités trouvées par l'outil
+# Vérifiez : make check EX=3
+# ============================================================================
+
+# Q1. Quels réglages de P-06 ne respectent pas le guide ? (il y en a 3)
+#     Recopiez les noms exacts : [NomDuReglage, AutreReglage]
+reglages_non_conformes: [PasswordAuthentication, PermitRootLogin, MaxAuthTries]
+
+# Q2. Quelle vulnérabilité de P-07 a la note technique (CVSS) la plus haute ?  V1 à V5
+cvss_le_plus_haut: "V1"
+
+# Q3. Le serveur concerné est-il joignable depuis Internet ? (oui / non)
+#     Cherchez-le dans P-02, puis lisez la dernière réponse de P-10.
+serveur_joignable: "non"
+
+# Q4. Et V2 : son service est-il joignable depuis Internet ? (oui / non)  Relisez l'exercice 1.
+v2_joignable: "oui"
+
+# Q5. Laquelle corrigez-vous EN PREMIER ? Pourquoi, en une ou deux phrases ?
+a_corriger_en_premier: "V2"
+pourquoi: "SRV-WEB est visible de tout Internet à cause de la règle R07 et porte PLANÉO. SRV-EDITION est isolé et allumé une fois par mois : on le corrige aussi, mais après."
+
+# Q6. La faille de l'exercice 1 la plus simple à utiliser n'apparaît pas dans P-07.
+#     Laquelle, et pourquoi l'outil ne la signale-t-il pas ?
+angle_mort_de_l_outil: "La console ouverte sans mot de passe. L'outil cherche des versions de logiciels connues comme vulnérables ; un mauvais choix de réglage n'a pas de numéro CVE."

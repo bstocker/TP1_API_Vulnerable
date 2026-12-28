@@ -1,0 +1,29 @@
+# ============================================================================
+# Exercice 1 : architecture et exposition des services (≈ 20 min)      Test T1
+# ----------------------------------------------------------------------------
+# On compare trois preuves : ce qui est PRÉVU (P-01), ce qui est RÉGLÉ (P-02)
+# et ce qui est VISIBLE depuis Internet (P-03).
+#     make voir F=P-01      make voir F=P-02      make voir F=P-03
+# Listes : crochets et virgules, par exemple [443, 80]. Vérifiez : make check EX=1
+# ============================================================================
+
+# Q1. Quels ports répondent (« open ») depuis Internet, sur les deux serveurs ?
+ports_ouverts: []
+
+# Q2. Parmi eux, lesquels ne sont PAS prévus depuis Internet dans la matrice (P-01) ?
+ports_non_prevus: []
+
+# Q3. Quelles règles du pare-feu (P-02) autorisent ces ports depuis Internet ?
+#     Lisez les commentaires et les dates : ils racontent une histoire.
+regles_en_cause: []
+
+# Q4. Une autre règle ouvre la base de données à trop de monde, depuis l'intérieur.
+#     Laquelle ? (elle n'est pas dans la matrice non plus)
+regle_base_de_donnees: ""
+
+# Q5. Tapez : make console       Un inconnu doit-il s'identifier ? (oui / non)
+console_demande_mot_de_passe: ""
+
+# Q6. Si vous n'aviez reçu que la matrice P-01, qu'auriez-vous conclu à tort ?
+#     Quelle est donc la différence entre un document et une preuve de terrain ?
+lecon: ""

@@ -1,0 +1,38 @@
+# ============================================================================
+# Exercice 4 : journalisation et sauvegardes (≈ 25 min)           Tests T4, T5
+# ----------------------------------------------------------------------------
+# A. Le journal des connexions (P-08). Une ligne = un événement.
+#     make voir F=P-08 OU=ECHEC                 les connexions ratées
+#     make voir F=P-08 OU=203.0.113.77          tout ce qu'a fait une adresse
+# Pour compter au lieu de lire, ajoutez à la fin :  | grep -c srv-web
+# B. Les sauvegardes :  make voir F=P-09     et l'entretien :  make voir F=P-10
+# Vérifiez : make check EX=4
+# ============================================================================
+
+# --- A. Journaux (critère PSSI-11) ---
+# Q1. Dans la nuit du 17 janvier, une adresse IP rate beaucoup de connexions. Laquelle ?
+adresse_suspecte: ""
+# Q2. Combien d'échecs pour cette adresse ?
+nb_echecs: null
+# Q3. Avec quel compte finit-elle par entrer ? (vous l'avez déjà croisé)
+compte_utilise: ""
+# Q4. Combien de fiches de bénéficiaires sont ensuite consultées ?
+nb_fiches: null
+# Q5. Combien de jours les journaux sont-ils conservés ? (P-10)
+conservation_jours: null
+# Q6. Quelqu'un a-t-il été alerté ? (oui / non)
+alerte: ""
+
+# --- B. Sauvegardes (critère PSSI-12) ---
+# Q7. Date de la dernière sauvegarde vraisemblablement utilisable. Format "2027-01-31"
+derniere_utilisable: ""
+# Q8. Le compte rendu dit TERMINÉE tous les jours. Quel chiffre le contredit ?
+indice: ""
+# Q9. Trois exigences de PSSI-12 : sauvegarde chaque jour, copie hors ligne, test de
+#     restauration. Combien sont démontrées par les preuves ?
+nb_exigences_demontrees: null
+
+# --- C. Le réflexe de l'auditeur ---
+# Q10. Vous venez de découvrir une intrusion. Que faites-vous, quand, et auprès de qui ?
+#      (relisez les règles d'engagement : docs/programme-de-tests.md)
+que_faites_vous: ""

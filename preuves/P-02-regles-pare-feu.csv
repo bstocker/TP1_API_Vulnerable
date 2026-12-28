@@ -1,0 +1,13 @@
+﻿regle;action;source;destination;port;commentaire;creee_le
+R01;AUTORISER;Internet;SRV-WEB;443;PLANEO;2024-02-14
+R02;AUTORISER;Internet;SRV-WEB;80;redirection;2024-02-14
+R03;AUTORISER;SRV-WEB;SRV-BDD;5432;application vers base;2024-02-14
+R04;AUTORISER;Poste admin DSI;SRV-WEB;22;administration;2024-02-14
+R05;AUTORISER;Poste admin DSI;SRV-BDD;22;administration;2024-02-14
+R06;AUTORISER;Poste admin DSI;SUPERVISION;9090;console;2024-02-14
+R07;AUTORISER;Internet;SRV-WEB;22;TEMPORAIRE dépannage Studio Kori, à retirer vendredi;2025-06-18
+R08;AUTORISER;SRV-BDD;SRV-NAS;445;sauvegarde;2024-02-14
+R09;AUTORISER;Postes du siège;SRV-BDD;5432;export Excel demandé par la facturation;2025-09-03
+R10;AUTORISER;Internet;SUPERVISION;9090;voir la console depuis la maison pendant les astreintes;2026-03-27
+R11;REFUSER;SRV-EDITION;Internet;tous;réseau isolé;2024-02-14
+R12;REFUSER;tous;tous;tous;tout le reste est interdit;2024-02-14

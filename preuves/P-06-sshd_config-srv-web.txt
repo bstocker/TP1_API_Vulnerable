@@ -1,0 +1,11 @@
+# Fichier /etc/ssh/sshd_config de SRV-WEB
+# Copié le 26 janvier 2027 à 09:15 en présence de Nadia Ferrand
+Port 22
+PubkeyAuthentication yes
+PasswordAuthentication yes
+PermitRootLogin yes
+PermitEmptyPasswords no
+MaxAuthTries 10
+X11Forwarding no
+LogLevel VERBOSE
+ClientAliveInterval 300

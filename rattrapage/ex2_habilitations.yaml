@@ -1,0 +1,33 @@
+# ============================================================================
+# Exercice 2 : comptes et habilitations (≈ 25 min)                     Test T2
+# ----------------------------------------------------------------------------
+# P-04 = les comptes de PLANÉO. P-05 = les personnes présentes selon les RH.
+#     make voir F=P-04 OU=role=admin        les comptes d'administration
+#     make voir F=P-04 OU=role=admin,mfa=non    deux conditions à la fois
+#     make croiser                          rapproche P-04 et P-05
+# Répondez avec les identifiants : [a.diop, b.lagarde]. Vérifiez : make check EX=2
+# ============================================================================
+
+# Q1. Combien de comptes ont le rôle admin ?
+nb_admins: 14
+
+# Q2. Quels comptes admin au nom d'UNE PERSONNE n'ont pas de MFA ? (critère PSSI-04)
+admins_sans_mfa: [s.mendes, d.ollivier, h.vasseur, p.novak.kori]
+
+# Q3. Quels comptes ne sont PAS nominatifs, alors que des personnes s'en servent ?
+#     (critère PSSI-03 ; svc-sauvegarde est utilisé par une machine, pas par une personne)
+comptes_partages: [admin, kori-support, test-recette]
+
+# Q4. Quels comptes sont encore actifs alors que la personne est partie ? (PSSI-03)
+partis_encore_actifs: [d.ollivier, l.perrin, h.lopez]
+
+# Q5. L'un d'eux s'est connecté APRÈS le départ de la personne. Lequel ?
+connecte_apres_depart: "l.perrin"
+
+# Q6. Quels comptes ont un rôle plus large que leur métier ? (PSSI-05)
+#     Il y en a deux évidents : un sur le terrain, un à la direction.
+droits_trop_larges: [e.henry, h.vasseur]
+
+# Q7. Tapez plusieurs fois : make echantillon N=10
+#     Un tirage de 10 comptes aurait-il suffi ? Que feriez-vous à la place ?
+echantillon: "Non : souvent, le tirage ne montre aucune anomalie. Comme deux fichiers suffisent, on rapproche toute la population avec les départs du SIRH."

@@ -1,0 +1,78 @@
+# ============================================================================
+# Exercice 6 : qualifier les constats → LIVRABLE (≈ 30 min)
+# ----------------------------------------------------------------------------
+# À lire d'abord : docs/qualifier-un-constat.md (3 min)
+# Vérifiez : make check EX=6. Puis : make registre
+# ============================================================================
+
+# --- A. Échauffement : de quoi parle chaque phrase ? ---
+# observation | non-conformite | vulnerabilite | risque
+tri:
+  S1: ""   # « Le 25 janvier, l'export P-04 contient 59 comptes, dont 14 comptes admin. »
+  S2: ""   # « L'API ne vérifie pas si la fiche demandée est au planning du demandeur : on peut en profiter. »
+  S3: ""   # « Un tiers prépare des vols à domicile grâce aux codes de porte et aux horaires. »
+  S4: ""   # « Les journaux sont gardés 30 jours, alors que PSSI-11 en demande 12 mois. »
+  S5: ""   # « La règle R07 a été créée le 18 juin 2025. »
+  S6: ""   # « Après une panne, les agences ignorent qui visiter : des personnes dépendantes restent seules. »
+
+# --- B. Les constats ---
+# observation   le FAIT, sans jugement : quoi, où, quand
+# preuves       références : P-01 à P-10, ou A1 à A6, ESSAIS, CONSOLE pour les tests en direct
+# critere       la règle attendue (PSSI-xx), ou une référence externe si la PSSI ne dit rien
+# cause         pourquoi c'est arrivé (organisation, oubli, contrat...), pas seulement « mal réglé »
+# scenario      ce qui pourrait arriver AU MÉTIER : aux bénéficiaires, aux visites, à la facturation
+# gravite, vraisemblance    de 1 à 4 (échelles dans docs/qualifier-un-constat.md)
+# justification pourquoi ces deux notes ; citez ce qui aggrave ou ce qui protège déjà
+constats:
+  C-01:   # exemple complet
+    titre: "Console de supervision ouverte à tous"
+    observation: "Le 25 janvier, la console répond depuis Internet sur le port 9090 et affiche les serveurs sans demander d'identification."
+    preuves: [P-01, P-02, P-03, CONSOLE]
+    critere: "PSSI-07 : seuls les flux de la matrice sont ouverts"
+    cause: "Règle R10 ajoutée pour les astreintes, sans validation ni revue des règles du pare-feu"
+    scenario: "Un inconnu redémarre les serveurs un matin de semaine : les intervenants n'ont plus leur planning et des visites sont manquées."
+    gravite: 3
+    vraisemblance: 4
+    justification: "Une journée sans planning touche toutes les agences. Aucune barrière : il suffit de connaître l'adresse."
+    recommandation: "Supprimer la règle R10 aujourd'hui ; ouvrir la console seulement par le VPN avec MFA ; revoir les règles chaque semestre."
+
+  C-02:   # l'observation est donnée, qualifiez-la
+    titre: "Un intervenant peut lire toutes les fiches"
+    observation: "Avec le compte de test intervenant, l'API renvoie la fiche 1047, absente de son planning, et l'export complet des 12 fiches de recette."
+    preuves: []
+    critere: ""
+    cause: ""
+    scenario: ""
+    gravite: null
+    vraisemblance: null
+    justification: ""
+    recommandation: ""
+
+  C-03:   # sujet au choix : comptes des personnes parties, journaux ou sauvegardes
+    titre: ""
+    observation: ""
+    preuves: []
+    critere: ""
+    cause: ""
+    scenario: ""
+    gravite: null
+    vraisemblance: null
+    justification: ""
+    recommandation: ""
+
+  C-04:   # note technique 10 sur 10... et pour le métier ?
+    titre: "Log4Shell sur SRV-EDITION"
+    observation: "Le 26 janvier, l'outil de scan signale la vulnérabilité CVE-2021-44228 (CVSS 10,0) sur SRV-EDITION."
+    preuves: []
+    critere: "PSSI-09 ne vise que les serveurs exposés à Internet ; bonne pratique : ANSSI, guide d'hygiène, mesure 34"
+    cause: ""
+    scenario: ""
+    gravite: null
+    vraisemblance: null
+    justification: ""
+    recommandation: ""
+
+# --- C. Un audit relève aussi ce qui fonctionne ---
+point_fort:
+  constat: ""
+  preuves: []
